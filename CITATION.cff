@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+title: "India Agricultural Land Valuation Open Data (2026)"
+message: "If you use these datasets, please cite Agriland Valuer (https://agrilandvaluer.com/)."
+authors:
+  - name: "Agriland Valuer"
+    website: "https://agrilandvaluer.com/"
+    email: "contact@agrilandvaluer.com"
+license: "CC-BY-4.0"
+version: "1.0.0"
+date-released: "2026-12-26"
+url: "https://agrilandvaluer.com/"

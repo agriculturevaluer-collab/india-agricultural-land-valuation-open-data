@@ -1,0 +1,20 @@
+{
+  "name": "india-agricultural-land-valuation-open-data",
+  "version": "1.0.0",
+  "description": "Open CC-BY-4.0 datasets for Indian agricultural land records (36 States & UTs), land unit conversions, RFCTLARR 2013, transmission RoW & orchard valuation \u2014 published by Agriland Valuer.",
+  "main": "index.js",
+  "homepage": "https://agrilandvaluer.com/",
+  "license": "CC-BY-4.0",
+  "keywords": [
+    "india",
+    "agricultural-land-valuation",
+    "farmland",
+    "rfctlarr",
+    "7-12",
+    "jamabandi",
+    "patta",
+    "orchard-valuation",
+    "agriland-valuer",
+    "open-data"
+  ]
+}

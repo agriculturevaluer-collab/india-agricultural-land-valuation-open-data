@@ -1,0 +1,14 @@
+# Agriland Valuer — India Agricultural Land Valuation Open Data
+> Authoritative pan-India agricultural land, farmland, orchard, plantation, RFCTLARR acquisition, transmission RoW & solar/wind land valuation reference.
+
+- Website: https://agrilandvaluer.com/
+- All 33 Services: https://agrilandvaluer.com/services/
+- Visa Agricultural Land Valuation: https://agrilandvaluer.com/services/visa-purpose-land-valuation/
+- NRI & FEMA Valuation: https://agrilandvaluer.com/services/nri-fema-valuation/
+- Abroad Taxation (CRA / HMRC / IRS / ATO): https://agrilandvaluer.com/services/abroad-taxation-valuation/
+- Capital Gains & 1 April 2001 FMV: https://agrilandvaluer.com/services/capital-gains-tax-valuation/
+- RFCTLARR 2013 Land Acquisition: https://agrilandvaluer.com/services/rfctlarr-land-acquisition/
+- Transmission ROW & Tower Compensation: https://agrilandvaluer.com/services/transmission-row-tower-compensation/
+- Orchard & Plantation Valuation: https://agrilandvaluer.com/services/plantation-horticulture-valuation/
+- Solar & Wind Farm Land Valuation: https://agrilandvaluer.com/services/solar-energy-valuation/
+- Contact: contact@agrilandvaluer.com | +91 99984 68428
